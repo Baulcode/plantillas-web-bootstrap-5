@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Rediseño de la app de rutas Kilómetro | Vera Montes</title>
+    <meta name="description" content="Cómo rediseñé una app de rutas en bicicleta: problema, proceso, decisiones de interfaz y resultado. Caso de estudio completo.">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_PE">
+    <meta property="og:site_name" content="Vera Montes">
+    <meta property="og:title" content="Rediseño de la app de rutas Kilómetro | Vera Montes">
+    <meta property="og:description" content="Cómo rediseñé una app de rutas en bicicleta: problema, proceso, decisiones de interfaz y resultado. Caso de estudio completo.">
+    <meta name="theme-color" content="#5b3df5">
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link href="assets/estilos.css" rel="stylesheet">
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Vera Montes",
+    "email": "vera@example.com",
+    "telephone": "+51 555 010 400",
+    "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Lima",
+        "addressCountry": "PE"
+    },
+    "sameAs": [
+        "https://github.com/",
+        "https://www.linkedin.com/"
+    ]
+}
+    </script>
+</head>
+<body>
+<a class="visually-hidden-focusable btn btn-dark position-absolute top-0 start-0 m-2 z-3" href="#contenido">Saltar al contenido</a>
+
+<header class="cabecera sticky-top">
+    <nav class="navbar navbar-expand-lg" aria-label="Menú principal">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <img src="assets/favicon.svg" alt="" width="34" height="34">
+                Vera Montes
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir o cerrar el menú">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+                                            <li class="nav-item"><a class="nav-link"  href="index.html">Trabajos</a></li>
+                                            <li class="nav-item"><a class="nav-link active"  aria-current="page"  href="proyecto.html">Caso de estudio</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="index.html#contacto">Contacto</a></li>
+        <li class="nav-item"><button class="btn btn-tema" type="button" data-cambiar-tema aria-pressed="false" aria-label="Tema oscuro"><i class="bi bi-circle-half" aria-hidden="true"></i></button></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+</header>
+
+<main id="contenido">
+<article class="caso">
+        <div class="container">
+            <h1>Kilómetro: planear una ruta en tres toques</h1>
+            <p class="lead col-lg-7">Una app para ciclistas urbanos que tenía muchas funciones y pocas personas que terminaran de crear una ruta.</p>
+            <img class="caso-imagen" src="assets/kilometro.svg" alt="Tres pantallas de la app Kilómetro: mapa, detalle de ruta y resumen" width="1200" height="520" fetchpriority="high">
+
+            <div class="row g-5 mt-1">
+                <aside class="col-lg-3">
+                    <dl class="ficha">
+                        <dt>Rol</dt><dd>Investigación, diseño y front-end</dd>
+                        <dt>Duración</dt><dd>10 semanas</dd>
+                        <dt>Herramientas</dt><dd>Papel, prototipos y Bootstrap 5</dd>
+                    </dl>
+                    <a href="https://github.com/" target="_blank" rel="noopener noreferrer" >Ver el código<span class="visually-hidden"> (se abre en otra pestaña)</span></a>                </aside>
+                <div class="col-lg-7 offset-lg-1 texto">
+                    <h2>El problema</h2>
+                    <p>Crear una ruta pedía nueve datos antes de mostrar el mapa. En las entrevistas, casi todos querían lo contrario: ver primero por dónde ir y ajustar después.</p>
+                    <h2>La decisión principal</h2>
+                    <p>Invertimos el orden. La app propone una ruta con lo que ya sabe y deja los ajustes a mano. El formulario desapareció y quedaron tres opciones: más corta, más llana o con más ciclovía.</p>
+                    <blockquote>El mapa dejó de ser el resultado y pasó a ser el punto de partida.</blockquote>
+                    <h2>El resultado</h2>
+                    <p>Crear una ruta pasó de nueve campos a tres toques. Usa este espacio para contar tus propios datos: qué mediste, cómo y qué cambió.</p>
+                    <a class="btn btn-principal btn-lg mt-3" href="index.html#contacto">Cuéntame tu proyecto</a>
+                </div>
+            </div>
+        </div>
+    </article>
+</main>
+
+<footer class="pie">
+    <div class="container d-flex flex-column flex-md-row justify-content-between gap-4">
+        <div>
+            <p class="pie-marca mb-1">Vera Montes</p>
+            <p class="mb-0">Lima · <a href="tel:+51555010400">+51 555 010 400</a> · <a href="mailto:vera@example.com">vera@example.com</a></p>
+        </div>
+        <ul class="list-unstyled d-flex gap-4 mb-0">
+                            <li><a href="https://github.com/" target="_blank" rel="noopener noreferrer" ><i class="bi bi-github" aria-hidden="true"></i> GitHub<span class="visually-hidden"> (se abre en otra pestaña)</span></a></li>
+                            <li><a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" ><i class="bi bi-linkedin" aria-hidden="true"></i> LinkedIn<span class="visually-hidden"> (se abre en otra pestaña)</span></a></li>
+                    </ul>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous" defer></script>
+<script src="assets/plantilla.js" defer></script>
+</body>
+</html>

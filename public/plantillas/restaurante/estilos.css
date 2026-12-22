@@ -1,0 +1,54 @@
+:root {
+    --mar: #17406d;
+    --mar-oscuro: #0f2d4f;
+    --limon: #ffd23f;
+    --tomate: #c8401b;
+    --suave: #e8f1f9;
+    --bs-body-color: #1b2735;
+    --bs-body-font-family: "Trebuchet MS", "Segoe UI", system-ui, sans-serif;
+    --bs-link-color-rgb: 23, 64, 109;
+    --bs-link-hover-color-rgb: 15, 45, 79;
+}
+html { scroll-padding-top: 5rem; }
+h1, h2, .navbar-brand, .pie-marca, .especial h3 { font-family: Rockwell, "Roboto Slab", "Rockwell Nova", Georgia, serif; font-weight: 700; text-wrap: balance; }
+h1 { font-size: clamp(2.5rem, 5.5vw, 4.2rem); line-height: 1.05; }
+h2 { font-size: clamp(1.7rem, 3vw, 2.4rem); }
+p { max-width: 60ch; }
+
+.cabecera { background: #fff; }
+.navbar-brand { color: var(--mar) !important; display: flex; align-items: center; gap: .6rem; font-size: 1.4rem; }
+.nav-link.active { color: var(--mar) !important; text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: .45rem; text-decoration-color: var(--limon); }
+
+.btn { --bs-btn-border-radius: 2rem; --bs-btn-padding-x: 1.4rem; --bs-btn-font-weight: 700; }
+.btn-principal { --bs-btn-bg: var(--mar); --bs-btn-color: #fff; --bs-btn-hover-bg: var(--mar-oscuro); --bs-btn-hover-color: #fff; --bs-btn-active-bg: var(--mar-oscuro); --bs-btn-active-color: #fff; }
+.btn-acento { --bs-btn-bg: var(--limon); --bs-btn-color: #2b2200; --bs-btn-hover-bg: #ffe07a; --bs-btn-hover-color: #2b2200; --bs-btn-active-bg: #ffe07a; --bs-btn-active-color: #2b2200; }
+.enlace { font-weight: 700; text-underline-offset: .3rem; }
+
+.portada { background: var(--mar); color: #fff; padding: clamp(3rem, 6vw, 5rem) 0; }
+.portada .lead { color: #d5e4f2; margin: 1.25rem 0 2rem; }
+.plato { width: min(100%, 28rem); height: auto; }
+.azulejos { height: 80px; background: url(azulejo.svg) center / 80px repeat-x; }
+
+.seccion { padding: clamp(3.5rem, 7vw, 6rem) 0; }
+.seccion-suave { background: var(--suave); }
+.especial { height: 100%; min-height: 15rem; padding: 1.75rem; border-radius: 1.25rem; display: flex; flex-direction: column; }
+.especial h3 { font-size: 1.6rem; }
+.especial strong { margin-top: auto; font-size: 1.5rem; }
+.especial-limon { background: var(--limon); color: #2b2200; }
+.especial-tomate { background: var(--tomate); color: #fff; }
+.especial-mar { background: var(--mar); color: #fff; }
+
+.horario { --bs-table-bg: transparent; font-size: 1.1rem; }
+.horario th, .horario td { padding: .9rem 0; border-color: #b9cfe3; }
+.horario td { text-align: right; font-variant-numeric: tabular-nums; }
+
+.platos li { padding: 1.1rem 0; border-top: 1px solid #cfdeec; }
+.platos h3 { font-size: 1.1rem; font-weight: 700; margin: 0 0 .2rem; }
+.platos p { margin: 0; color: #46566a; }
+.precio { font-weight: 700; color: var(--mar); white-space: nowrap; }
+.alergenos { display: block; font-size: .875rem; color: #5c6b7d; }
+
+.pie { background: var(--mar-oscuro); color: #d5e4f2; padding: 3rem 0; }
+.pie a { color: #fff; }
+.pie-marca { font-size: 1.4rem; color: var(--limon); }
+a[href^="tel:"] { white-space: nowrap; }

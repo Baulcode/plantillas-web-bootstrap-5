@@ -1,58 +1,149 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# 3 plantillas web Bootstrap 5 profesionales y gratis
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+Tres sitios completos hechos con **Bootstrap 5.3**: una **empresa de servicios**, un **restaurante** y
+un **portafolio profesional**. Cada uno tiene dos páginas, diseño adaptable y SEO básico. Úsalos como
+**HTML estático** (carpeta `html/`) o dentro del proyecto **Laravel 13** incluido.
 
-## About Laravel
+![3 plantillas web Bootstrap 5 gratis](docs/img/portada-plantillas-web-bootstrap-5.png)
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+## Características
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+- **Tres diseños distintos**, no uno con colores cambiados: cada plantilla tiene su tipografía, su paleta y su estructura.
+- **HTML listo para subir** a cualquier hosting, sin compilar nada.
+- **Sin jQuery** y sin imágenes de terceros: las ilustraciones son SVG propios que puedes modificar.
+- **SEO básico**: título y descripción por página, canonical, Open Graph, datos estructurados JSON-LD, sitemap y robots.
+- **Enlaces externos seguros**: todos llevan `rel="noopener noreferrer"`, y un componente añade `sponsored`, `ugc` o `nofollow` cuando corresponde.
+- **Accesible**: enlace para saltar al contenido, etiquetas en los formularios y menú manejable con teclado.
+- **Formulario de contacto** que funciona en Laravel, con validación, límite de envíos y campo trampa contra bots.
+- **Exportador a HTML** con tu dominio: `php artisan plantillas:exportar`.
+- 23 pruebas con PHPUnit.
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+## Las plantillas
 
-## Learning Laravel
+### 1. Empresa de servicios
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+Para asesorías, consultoras y negocios B2B. Incluye portada, servicios, proceso, planes con precios, preguntas frecuentes y contacto.
 
-In addition, [Laracasts](https://laracasts.com) contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+| Escritorio | Página de servicios | Móvil |
+|---|---|---|
+| <img src="docs/img/plantilla-empresa-escritorio.png" alt="Plantilla web Bootstrap 5 para empresa, vista de escritorio" width="380"> | <img src="docs/img/plantilla-empresa-servicios.png" alt="Página de servicios y precios de la plantilla de empresa" width="380"> | <img src="docs/img/plantilla-empresa-movil.png" alt="Plantilla de empresa en el móvil" width="150"> |
 
-You can also watch bite-sized lessons with real-world projects on [Laravel Learn](https://laravel.com/learn), where you will be guided through building a Laravel application from scratch while learning PHP fundamentals.
+### 2. Restaurante
 
-## Agentic Development
+Para restaurantes, cafeterías y bares. Incluye platos destacados, carta con precios y alérgenos, horario y reservas.
 
-Laravel's predictable structure and conventions make it ideal for AI coding agents like Claude Code, Cursor, and GitHub Copilot. Install [Laravel Boost](https://laravel.com/docs/ai) to supercharge your AI workflow:
+| Escritorio | Página de la carta | Móvil |
+|---|---|---|
+| <img src="docs/img/plantilla-restaurante-escritorio.png" alt="Plantilla web Bootstrap 5 para restaurante, vista de escritorio" width="380"> | <img src="docs/img/plantilla-restaurante-carta.png" alt="Carta con precios de la plantilla de restaurante" width="380"> | <img src="docs/img/plantilla-restaurante-movil.png" alt="Plantilla de restaurante en el móvil" width="150"> |
+
+### 3. Portafolio profesional
+
+Para diseñadores, programadores y freelancers. Incluye trabajos, caso de estudio, contacto y tema claro u oscuro.
+
+| Escritorio | Caso de estudio | Móvil |
+|---|---|---|
+| <img src="docs/img/plantilla-portafolio-escritorio.png" alt="Plantilla web Bootstrap 5 de portafolio, vista de escritorio" width="380"> | <img src="docs/img/plantilla-portafolio-proyecto.png" alt="Caso de estudio de la plantilla de portafolio" width="380"> | <img src="docs/img/plantilla-portafolio-movil.png" alt="Plantilla de portafolio en el móvil" width="150"> |
+
+## Requisitos
+
+- **HTML estático:** un navegador. Bootstrap y sus iconos se cargan desde un CDN.
+- **Laravel:** PHP 8.3 o superior con `pdo_sqlite` y `mbstring`, y Composer.
+
+## Instalación
+
+**Opción A: solo HTML.** Descomprime el ZIP, entra en `html/empresa`, `html/restaurante` o `html/portafolio` y abre `index.html`. Para publicarla, sube el contenido de esa carpeta a tu hosting.
+
+**Opción B: con Laravel.**
+
+1. Clona el repositorio:
+   ```bash
+   git clone https://github.com/Baulcode/plantillas-web-bootstrap-5.git
+   ```
+2. Entra en la carpeta:
+   ```bash
+   cd plantillas-web-bootstrap-5
+   ```
+3. Instala las dependencias:
+   ```bash
+   composer install
+   ```
+4. Crea el archivo de entorno:
+   ```bash
+   cp .env.example .env
+   ```
+5. Genera la clave de la aplicación:
+   ```bash
+   php artisan key:generate
+   ```
+6. Crea la base de datos SQLite (si no existe):
+   ```bash
+   touch database/database.sqlite
+   ```
+7. Ejecuta las migraciones y carga los mensajes de ejemplo:
+   ```bash
+   php artisan migrate --seed
+   ```
+8. Arranca el servidor:
+   ```bash
+   php artisan serve
+   ```
+9. Abre http://127.0.0.1:8000 en el navegador. No hace falta usuario.
+
+## Uso
+
+### Cambiar los datos
+
+Marca, teléfono, correo, redes, títulos y descripciones están en `config/plantillas.php`. Los textos de cada página, en `resources/views/plantillas/{plantilla}`. Los colores, al inicio de `public/plantillas/{plantilla}/estilos.css`.
+
+Los nombres, precios, teléfonos y casos son **de ejemplo**: sustitúyelos por los tuyos antes de publicar.
+
+### Exportar a HTML con tu dominio
 
 ```bash
-composer require laravel/boost --dev
-
-php artisan boost:install
+php artisan plantillas:exportar restaurante --url=https://tudominio.com
 ```
 
-Boost provides your agent 15+ tools and skills that help agents build Laravel applications while following best practices.
+Con `--url` se añaden el canonical, las etiquetas Open Graph, `sitemap.xml` y `robots.txt`. Sin ella, esas URL se omiten.
 
-## Contributing
+### Enlaces externos
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+```blade
+<x-enlace-externo href="https://example.com">Fuente</x-enlace-externo>
+<x-enlace-externo href="https://example.com" tipo="patrocinado">Anunciante</x-enlace-externo>
+```
 
-## Code of Conduct
+| `tipo` | `rel` resultante |
+|---|---|
+| (sin tipo) | `noopener noreferrer` |
+| `patrocinado` | `noopener noreferrer sponsored` |
+| `usuario` | `noopener noreferrer ugc` |
+| `sin-aval` | `noopener noreferrer nofollow` |
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+### Formulario
 
-## Security Vulnerabilities
+En Laravel, los mensajes se guardan en la base de datos. Míralos con:
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+```bash
+php artisan mensajes:listar
+```
 
-## License
+En el HTML estático, pon la dirección de tu servicio en `action` y quita `data-sin-conectar` del formulario.
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+### Pruebas
+
+```bash
+php artisan test
+```
+
+## Artículos relacionados
+
+| Artículo | Enlace |
+|---|---|
+| Login Form usando Bootstrap5: Descarga gratis | <a href="https://www.baulphp.com/blog/login-form-usando-bootstrap5-descarga-gratis/" rel="noopener">Leer artículo</a> |
+| Menú responsive HTML y CSS Flex | <a href="https://www.baulphp.com/blog/menu-responsive-html-y-css-flex/" rel="noopener">Leer artículo</a> |
+| Dividir en dos columnas Bootstrap: Solución | <a href="https://www.baulphp.com/blog/dividir-en-dos-columnas-bootstrap-solucion/" rel="noopener">Leer artículo</a> |
+| Cómo hacer SEO en Laravel 11 paso a paso | <a href="https://www.baulphp.com/blog/seo-en-laravel-11-paso-a-paso/" rel="noopener">Leer artículo</a> |
+
+## Licencia
+
+Código abierto bajo la licencia <a href="https://opensource.org/licenses/MIT" rel="noopener noreferrer license">MIT</a>: puedes usar las plantillas en proyectos personales y comerciales.

@@ -1,0 +1,63 @@
+:root {
+    --verde: #12372a;
+    --verde-medio: #1f5a45;
+    --suave: #eaf2ec;
+    --acento: #f3b63f;
+    --bs-body-color: #1c2b25;
+    --bs-body-font-family: "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", sans-serif;
+    --bs-link-color-rgb: 31, 90, 69;
+    --bs-link-hover-color-rgb: 18, 55, 42;
+}
+html { scroll-padding-top: 5rem; }
+h1, h2, h3 { font-weight: 650; letter-spacing: -.02em; text-wrap: balance; }
+h1 { font-size: clamp(2.3rem, 5vw, 3.6rem); line-height: 1.08; }
+h2 { font-size: clamp(1.7rem, 3vw, 2.4rem); }
+h3 { font-size: 1.25rem; }
+p { max-width: 62ch; }
+
+.cabecera { background: #fff; border-bottom: 1px solid #dfe8e2; }
+.navbar-brand { font-weight: 700; display: flex; align-items: center; gap: .6rem; }
+.nav-link.active { font-weight: 600; color: var(--verde) !important; }
+
+.btn { --bs-btn-font-weight: 600; --bs-btn-border-radius: .5rem; }
+.btn-principal { --bs-btn-bg: var(--verde); --bs-btn-color: #fff; --bs-btn-hover-bg: var(--verde-medio); --bs-btn-hover-color: #fff; --bs-btn-active-bg: var(--verde-medio); --bs-btn-active-color: #fff; }
+.btn-acento { --bs-btn-bg: var(--acento); --bs-btn-color: #2a1d00; --bs-btn-hover-bg: #ffc95c; --bs-btn-hover-color: #2a1d00; --bs-btn-active-bg: #ffc95c; --bs-btn-active-color: #2a1d00; }
+
+.portada { background: var(--verde); color: #fff; padding: clamp(3.5rem, 8vw, 7rem) 0; }
+.portada .lead { color: #d3e3da; margin: 1.25rem 0 2rem; }
+.cierre { background: #fff; color: #1c2b25; border-radius: 1rem; padding: clamp(1.25rem, 3vw, 2.25rem); max-width: 30rem; margin-left: auto; }
+.cierre-barra { height: .5rem; border-radius: 1rem; background: var(--suave); overflow: hidden; }
+.cierre-barra span { display: block; width: 75%; height: 100%; background: var(--acento); }
+.cierre li { display: flex; align-items: center; gap: .75rem; padding: .85rem 0; border-top: 1px solid #e4ece7; }
+.cierre li span { margin-left: auto; color: #5a6b63; font-size: .9rem; }
+.cierre .hecha i { color: #2c8a63; }
+
+.seccion { padding: clamp(3.5rem, 7vw, 6rem) 0; }
+.seccion-suave { background: var(--suave); }
+.bloque { background: var(--suave); border-radius: 1rem; padding: 1.75rem; }
+.bloque > i { font-size: 1.6rem; color: var(--verde-medio); }
+.bloque h3 { margin-top: .75rem; }
+.bloque-grande { background: var(--verde); color: #fff; padding: clamp(1.75rem, 4vw, 3rem); display: flex; flex-direction: column; justify-content: flex-end; }
+.bloque-grande > i { color: var(--acento); font-size: 2.6rem; }
+.bloque-grande h3 { font-size: 1.8rem; }
+.bloque-grande a { color: var(--acento); font-weight: 600; }
+
+.pasos { list-style: none; counter-reset: paso; padding: 0; margin: 0; }
+.pasos li { counter-increment: paso; display: grid; grid-template-columns: 3.5rem 1fr; padding: 1.5rem 0; border-top: 1px solid #c9dacf; }
+.pasos li::before { content: counter(paso); grid-row: span 2; font-size: 2rem; font-weight: 700; line-height: 1; color: var(--verde-medio); }
+.pasos p { margin: 0; }
+
+.plan { border: 1px solid #cfdcd4; border-radius: 1rem; padding: 2rem; display: flex; flex-direction: column; }
+.plan-destacado { background: var(--verde); color: #fff; border-color: var(--verde); }
+.plan .precio { font-size: 2.6rem; font-weight: 700; letter-spacing: -.03em; }
+.plan .precio small { font-size: 1rem; font-weight: 400; letter-spacing: 0; }
+.plan li { display: flex; gap: .6rem; padding: .35rem 0; }
+.plan ul { margin-bottom: 2rem; }
+
+.accordion { --bs-accordion-bg: transparent; --bs-accordion-active-bg: transparent; --bs-accordion-active-color: var(--verde); --bs-accordion-btn-padding-x: 0; --bs-accordion-body-padding-x: 0; --bs-accordion-border-color: #c9dacf; }
+.accordion-button { font-weight: 600; font-size: 1.1rem; }
+
+.pie { background: var(--verde); color: #d3e3da; padding: 3rem 0; }
+.pie a { color: #fff; }
+.pie-marca { font-weight: 700; font-size: 1.25rem; color: #fff; }
+a[href^="tel:"] { white-space: nowrap; }
